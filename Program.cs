@@ -1,11 +1,12 @@
 ﻿using System.Text.Json;
-using LaptopService.Core.Services.ConcreteClass;
-using LaptopService.Core.Services.Interface;
-using LaptopService.Infrastructure.Repositories.ConcreteClass;
-using LaptopService.Infrastructure.Repositories.Interface;
+using LaptopService.Core.Services.AssetServices.ConcreteClass;
+using LaptopService.Core.Services.AssetServices.Interface;
+using LaptopService.Infrastructure.Repositories.AssetRepo.ConcreteClass;
+using LaptopService.Infrastructure.Repositories.AssetRepo.Interface;
 using LaptopService.Models;
 using LaptopService.Utility;
 using Microsoft.EntityFrameworkCore;
+
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -34,6 +35,9 @@ builder.Services.AddControllers()
 
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
+
+//🔧LaptopService
+builder.Services.AddScoped<IAssetService, AssetService>();
 
 
 builder.Services.AddCors(options =>

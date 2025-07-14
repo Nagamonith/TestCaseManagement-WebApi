@@ -1,5 +1,5 @@
 ﻿using System.ComponentModel.DataAnnotations;
-using LaptopService.Core.Services.Interface;
+using LaptopService.Core.Services.AssetServices.Interface;
 using LaptopService.Dtos;
 using LaptopService.Models;
 using Microsoft.AspNetCore.Mvc;

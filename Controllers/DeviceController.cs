@@ -1,4 +1,4 @@
-﻿using LaptopService.Core.Services.Interface;
+﻿using LaptopService.Core.Services.AssetServices.Interface;
 using LaptopService.Dtos;
 using LaptopService.Models;
 using LaptopService.Utility;
